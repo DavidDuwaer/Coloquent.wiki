@@ -1,4 +1,4 @@
-[How to use Coloquent](https://github.com/DavidDuwaer/Coloquent/wiki/How-to-use-Coloquent)
+### [How to use Coloquent](https://github.com/DavidDuwaer/Coloquent/wiki/How-to-use-Coloquent)
 
 [Setting up Coloquent](https://github.com/DavidDuwaer/Coloquent/wiki/Setting-up-Coloquent)
 
