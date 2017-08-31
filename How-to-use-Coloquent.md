@@ -1,3 +1,8 @@
+The usage example below, of which the class definitions of `Teacher`, `Student`, `School` and `Address` are not shown, shows how Coloquent is used to
+
+1. Build an HTTP request to retrieve an assembly of models
+1. Retrieve full-fledged interrelated models from Coloquent's response
+
 ```typescript
 Teacher
     .where('gender', 'm')                   // sets a filter
