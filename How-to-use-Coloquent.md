@@ -20,3 +20,13 @@ Teacher
         }
     });
 ```
+
+Each aspect of this example is elaborated in the following paragraphs.
+
+## Query building
+### Running a query
+### Filtering
+### Sorting
+### Limiting
+
+## The response object
