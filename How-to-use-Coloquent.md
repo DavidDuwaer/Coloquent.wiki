@@ -6,5 +6,12 @@ Teacher
     .get()                                  // submits the HTTP request, returns an ES6 Promise
     .then(function (response: PluralResponse) {
         let teachers = response.getData();
+        foreach (let teacher of teachers) {
+            let students = teacher.getStudents();
+            let schools = teacher.getSchools();
+            foreach (let school of schools) {
+                let address = school.getAddress();
+            }
+        }
     });
 ```
