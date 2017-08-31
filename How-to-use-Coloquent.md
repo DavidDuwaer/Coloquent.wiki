@@ -21,12 +21,6 @@ Teacher
     });
 ```
 
-Each aspect of this example is elaborated in the following paragraphs.
+Each aspect of this example is elaborated in the following subsections
 
-## Query building
-### Running a query
-### Filtering
-### Sorting
-### Limiting
-
-## The response object
+1. [Retrieving](https://github.com/DavidDuwaer/Coloquent/wiki/Retrieving)
