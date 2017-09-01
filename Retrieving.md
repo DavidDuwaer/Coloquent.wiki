@@ -8,7 +8,7 @@ Because this is not a database query but an API query, results of multiple objec
 ```typescript
 Artist.get(3)
 ```
-...which retrieves the third page. The default page size of the underlying API can be overridden; how this is done is explained here.
+...which retrieves the third page. The default page size of the underlying API can be overridden; how this is done is explained [here](https://github.com/DavidDuwaer/Coloquent/wiki/Configuration#pagination).
 
 ### Running a query
 ### Filtering
