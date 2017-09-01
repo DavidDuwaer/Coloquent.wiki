@@ -12,6 +12,18 @@ Artist.get(3)
 ...which retrieves the third page. The default page size of the underlying API can be overridden; how this is done is explained [here](https://github.com/DavidDuwaer/Coloquent/wiki/Configuration#pagination).
 
 #### Running a query retrieving a single object
+A single object can be retrieved either by ID
+```typescript
+Artist.find(123)
+```
+Which can also be a string
+```typescript
+Artist.find('thedeadmilkmen')
+```
+Or a single object is retrieved by taking only the first result of some query
+```typescript
+Artist.first();
+```
 ### Filtering
 ### Sorting
 ### Limiting
