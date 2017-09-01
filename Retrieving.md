@@ -22,7 +22,7 @@ Artist.find('thedeadmilkmen')
 ```
 Or a single object is retrieved by taking only the first result of some query
 ```typescript
-Artist.first();
+Artist.first()
 ```
 ### Filtering
 ### Sorting
