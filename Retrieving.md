@@ -1,5 +1,6 @@
 ## Query building
-### Retrieving multiple objects
+### Running a query
+#### Running a query retrieving multiple objects
 The most simple query is to retrieve all objects of a certain kind.
 ```typescript
 Artist.get()
@@ -10,7 +11,7 @@ Artist.get(3)
 ```
 ...which retrieves the third page. The default page size of the underlying API can be overridden; how this is done is explained [here](https://github.com/DavidDuwaer/Coloquent/wiki/Configuration#pagination).
 
-### Running a query
+#### Running a query retrieving a single object
 ### Filtering
 ### Sorting
 ### Limiting
