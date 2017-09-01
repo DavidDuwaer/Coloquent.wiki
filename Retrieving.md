@@ -18,13 +18,20 @@ Artist.find(123)
 ```
 Which can also be a string
 ```typescript
-Artist.find('thedeadmilkmen')
+Artist.find('tomaskalnoky')
 ```
 Or a single object is retrieved by taking only the first result of some query
 ```typescript
 Artist.first()
 ```
 ### Filtering
+A filter can be applied on a property of the object you are trying to retrieve.
+```typescript
+Artist
+    .where('gender', 'm')
+    .get()
+```
+
 ### Sorting
 ### Limiting
 
