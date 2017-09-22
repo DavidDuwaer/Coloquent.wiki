@@ -23,6 +23,8 @@ Teacher
 
 Each aspect of this example is elaborated in the following subsections
 
+## Subsections
+
 1. [Retrieving](https://github.com/DavidDuwaer/Coloquent/wiki/Retrieving)
 1. [Creating and saving](https://github.com/DavidDuwaer/Coloquent/wiki/Creating-and-saving)
 1. [Deleting](https://github.com/DavidDuwaer/Coloquent/wiki/Deleting)
