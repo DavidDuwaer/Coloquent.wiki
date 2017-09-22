@@ -46,6 +46,14 @@ Artist
     .get()
 ```
 ### Limiting (not yet released)
+It could be that you are only interested in the 10 youngest `Artists`. Limit your number of query results by writing
+```typescript
+Artist
+    .orderBy('birthDate', 'desc')
+    .limit(10)
+    .get()
+```
+The `limit` clause also works without the `orderBy` clause, of course.
 
 ## The response object
 From the response object, queried objects can be retrieved like this.
