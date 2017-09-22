@@ -33,6 +33,18 @@ Artist
 ```
 
 ### Sorting
+The following query would return the first page of artists ordered by their birthdate in ascending order.
+```typescript
+Artist
+    .orderBy('birthDate', 'asc')
+    .get()
+```
+We can also write `.orderBy('birthDate')`; it would yield the same result as ascending order is the default. To use descending order, write
+```typescript
+Artist
+    .orderBy('birthDate', 'desc')
+    .get()
+```
 ### Limiting
 
 ## The response object
