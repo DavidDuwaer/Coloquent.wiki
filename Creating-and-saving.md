@@ -8,7 +8,7 @@ This query may do two things, based on if `artist` has an ID set prior to callin
 1. If `artist` _has_ an ID set (i.e. `artist.getId()` would not return `null`), then this would yield an HTTP PATCH query. If no `Artist` with the ID is found in the backend, this query would fail.
 1. If `artist` _does not have_ an ID set, this query would yield an HTTP POST query, creating a new `Artist` in the backend.
 
-## The response object
+## The response object (not yet released)
 Like any Coloquent query, `save()` returns a `Promise`, and it will pass a `SaveResponse` to the callback you register, e.g.
 ```typescript
 artist
