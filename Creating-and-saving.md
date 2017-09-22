@@ -14,7 +14,7 @@ Like any Coloquent query, `save()` returns a `Promise`, and it will pass a `Save
 artist
     .save()
     .then(function(SaveResponse response) {
-        let savedArtist = response.getModel();
+        let savedArtist: Artist = response.getModel();
     });
 ```
 Now `savedArtist` is the same as `artist`, except after it has been saved. In case `artist` does not have an ID set -making `artist.save()` create a new `Artist` in the backend- then `savedArtist` comes with the new ID that was created for `artist`. One can also directly obtain the new ID:
@@ -22,6 +22,6 @@ Now `savedArtist` is the same as `artist`, except after it has been saved. In ca
 artist
     .save()
     .then(function(SaveResponse response) {
-        let artistId = response.getModelId();
+        let artistId: string = response.getModelId();
     });
 ```
