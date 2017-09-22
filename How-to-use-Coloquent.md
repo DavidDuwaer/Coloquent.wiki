@@ -21,7 +21,7 @@ Teacher
     });
 ```
 
-Each aspect of this example is elaborated in the following subsections
+Each aspect of this example and more is elaborated in the following subsections
 
 ## Subsections
 
