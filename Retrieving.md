@@ -45,7 +45,7 @@ Artist
     .orderBy('birthDate', 'desc')
     .get()
 ```
-### Limiting
+### Limiting (not yet released)
 
 ## The response object
 From the response object, queried objects can be retrieved like this.
