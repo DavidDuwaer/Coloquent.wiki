@@ -18,7 +18,7 @@ The `DeleteResponse` only has the `isSuccess` method. It is therefore only usefu
 artist
     .delete()
     .then(function(DeleteResponse response) {
-        // ending up here means the deletion was successful
+        // ending up here for a JSON API means the deletion was successful
         let deleted = response.isSuccess(); // will always be true
     })
     .catch(function () {
