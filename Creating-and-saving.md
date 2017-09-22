@@ -9,3 +9,12 @@ This query may do two things, based on if `artist` has an ID set prior to callin
 1. If `artist` _does not have_ an ID set, this query would yield an HTTP POST query, creating a new `Artist` in the backend.
 
 ## The response object
+Like any Coloquent query, `save()` returns a `Promise`, and it will pass a `SaveResponse` to the callback you register, e.g.
+```typescript
+artist
+    .save()
+    .then(function(SaveResponse response) {
+        let savedArtist = response.getModel();
+    });
+```
+Now `savedArtist` is the same as `artist`, except after it has been saved. In case `artist` does not have an ID set -making `artist.save()` create a new `Artist` in the backend- then `savedArtist` comes with the new ID that was created for `artist`.
