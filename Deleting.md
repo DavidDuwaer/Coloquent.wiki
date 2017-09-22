@@ -10,10 +10,10 @@ Deleting an object returns a promise, and a `DeleteResponse` is passed to the ca
 artist
     .delete()
     .then(function(DeleteResponse response) {
-        let deleted = response.isSuccess();
+        let deleted: boolean = response.isSuccess();
     });
 ```
-This is, of course only useful when you are not using a `catch` clause, i.e. when writing
+The `DeleteResponse` only has the `isSuccess` method. It is therefore only useful when you are not using a `catch` clause, i.e. when you are writing
 ```typescript
 artist
     .delete()
@@ -25,3 +25,4 @@ artist
         // ending up here means the deletion was unsuccessful
     });
 ```
+then `DeleteResponse` contains no extra information, as any unsuccessful deletion would in a proper JSON API always result in an HTTP error response.
