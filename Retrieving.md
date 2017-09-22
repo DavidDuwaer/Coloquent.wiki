@@ -42,5 +42,26 @@ Artist
     .get()
     .then(function (PluralResponse response) {
         let artists: Artist[] = response.getData();
-    })
+    });
 ```
+
+One can also directly access included models with `getIncluded()` as follows follows
+```typescript
+Artist
+    .get()
+    .include('albums')
+    .then(function (PluralResponse response) {
+        let albums: Album[] = response.getIncluded();
+    });
+```
+
+Note that `getIncluded()` returns all included models, even when there are multiple includes. So in
+```typescript
+Artist
+    .get()
+    .include('albums.songs')
+    .then(function (PluralResponse response) {
+        let albumsAndSongs: Model[] = response.getIncluded();
+    });
+```
+the array `albumsAndSongs` contains both `Album` and `Song` objects.
