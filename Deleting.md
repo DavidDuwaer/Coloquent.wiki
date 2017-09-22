@@ -13,7 +13,7 @@ artist
         let deleted: boolean = response.isSuccess();
     });
 ```
-The `DeleteResponse` only has the `isSuccess` method. It is therefore only useful when you are not using a `catch` clause, i.e. when you are writing
+The `DeleteResponse` only has the `isSuccess` method. It is therefore only useful when you are not using a `catch` clause or when the underlying API is not following the JSON API standard in all cases. I.e. when you are writing
 ```typescript
 artist
     .delete()
