@@ -36,3 +36,11 @@ Artist
 ### Limiting
 
 ## The response object
+From the response object, queried objects can be retrieved like this.
+```typescript
+Artist
+    .get()
+    .then(function (PluralResponse response) {
+        let artists: Artist[] = response.getData();
+    })
+```
