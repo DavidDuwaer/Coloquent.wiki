@@ -45,7 +45,7 @@ Artist
     .orderBy('birthDate', 'desc')
     .get()
 ```
-### Limiting (not yet released)
+### Limiting (not yet released, issue #22)
 It could be that you are only interested in the 10 youngest `Artists`. Limit your number of query results by writing
 ```typescript
 Artist
