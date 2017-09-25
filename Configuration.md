@@ -18,5 +18,5 @@ class YourModel extends Model
     protected static paginationStrategy = PaginationStrategy.OffsetBased;
 }
 ```
-### Overriding offset-based pagination parameter names
-### Overriding page-based pagination parameter names
+### Overriding offset-based pagination parameter names (not released yet, see issue #23)
+### Overriding page-based pagination parameter names (not released yet, see issue #23)
