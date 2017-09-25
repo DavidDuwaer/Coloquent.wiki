@@ -8,14 +8,14 @@ Coloquent has to translate its queries to HTTP URL strings, and in this process 
 ```typescript
 class YourModel extends Model
 {
-    protected static paginationStrategy: PaginationStrategy = PaginationStrategy.PageBased;
+    protected static paginationStrategy = PaginationStrategy.PageBased;
 }
 ```
 To explicitly use offset-based pagination, write
 ```typescript
 class YourModel extends Model
 {
-    protected static paginationStrategy: PaginationStrategy = PaginationStrategy.OffsetBased;
+    protected static paginationStrategy = PaginationStrategy.OffsetBased;
 }
 ```
 ### Overriding offset-based pagination parameter names
