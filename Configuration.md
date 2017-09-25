@@ -19,4 +19,7 @@ class YourModel extends Model
 }
 ```
 ### Overriding offset-based pagination parameter names (not released yet, see issue #23)
+The default offset-based pagination parameter names are `page[offset]` for indicating the offset, and `page[limit]` for indicating the maximum number of items returned.
+
 ### Overriding page-based pagination parameter names (not released yet, see issue #23)
+The default page-based pagination parameter names are `page[number]` for indicating the page number, and `page[size]` for indicating the number of items on each page.
