@@ -14,8 +14,8 @@ Teacher
         foreach (const teacher of teachers) {
             const students = teacher.getStudents();
             const schools = teacher.getSchools();
-            foreach (let school of schools) {
-                let address = school.getAddress();
+            foreach (const school of schools) {
+                const address = school.getAddress();
             }
         }
     });
