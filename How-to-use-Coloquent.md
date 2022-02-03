@@ -10,10 +10,10 @@ Teacher
     .with('schools.address')        // eager loads directly and indirectly related models
     .get()                          // submits the HTTP request, returns an ES6 Promise
     .then(response => {
-        let teachers = response.getData();
-        foreach (let teacher of teachers) {
-            let students = teacher.getStudents();
-            let schools = teacher.getSchools();
+        const teachers = response.getData();
+        foreach (const teacher of teachers) {
+            const students = teacher.getStudents();
+            const schools = teacher.getSchools();
             foreach (let school of schools) {
                 let address = school.getAddress();
             }
